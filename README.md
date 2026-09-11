@@ -7,6 +7,19 @@
   <a target="_blank" href="/images/wechat.png">🙋‍♂️ 微信交流群</a>
 </p>
 
+> This repository is a fork of [chaitin/PandaWiki](https://github.com/chaitin/PandaWiki). It retains the upstream project's identity and AGPL-3.0 licensing.
+
+## Overview
+
+PandaWiki is an open-source, AI-model-powered knowledge-base system for
+building product documentation, technical documentation, FAQs, and blogs. It
+provides AI-assisted writing, question answering, and search. The project also
+supports rich-text editing with Markdown and HTML, content import from web
+URLs, sitemaps, RSS feeds, and offline files, plus integrations such as web
+widgets and chat bots.
+
+The original Chinese getting-started guide and screenshots follow.
+
 ## 👋 项目介绍
 
 PandaWiki 是一款 AI 大模型驱动的**开源知识库搭建系统**，帮助你快速构建智能化的 **产品文档、技术文档、FAQ、博客系统**，借助大模型的力量为你提供 **AI 创作、AI 问答、AI 搜索** 等能力。
